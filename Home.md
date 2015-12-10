@@ -6,3 +6,4 @@ The KMeans algorithm clusters data by trying to separate samples in n groups of 
 
 The k-means algorithm divides a set of _N_ samples _X_ into _K_ disjoint clusters _C_, each described by the mean \mu_j of the samples in the cluster. The means are commonly called the cluster “centroids”; note that they are not, in general, points from _X_, although they live in the same space. The K-means algorithm aims to choose centroids that minimise the inertia, or within-cluster sum of squared criterion:
 
+\sum_{i=0}^{n}\min_{\mu_j \in C}(||x_j - \mu_i||^2)
