@@ -1,9 +1,12 @@
 # K-means
 Welcome on wiki page of K-means clustering algorithm. Main target is preparing our own implementation of K-meas clustering algorithm in object oriented script language like Python.
 
-To run this algorithm you are suppose to execute skeleton.py module. Documents to be clustered are situated inside input directory.
+To perform this algorithm you are suppose to run skeleton.py module. Documents to be clustered are situated inside input directory. From file useless_words.txt are taken the most common words in English, which won't be processed. Then documents are loaded from categories and histogram of words frequency is made for each one. 
+At this point algorithm is executed and output data are presented in output.txt file in below form:
+('Group: <number>', ('input/<category>', '<document_name>.txt'), "Most common words in group: <list_of_five_most_common_words>")
+_logger.info is used in purpouse of logging information and stdout is redirected on stdin of info.log file
 
-## Description
+## Description from scikit-learn
 The KMeans algorithm clusters data by trying to separate samples in n groups of equal variance, minimizing a criterion known as the inertia or within-cluster sum-of-squares. This algorithm requires the number of clusters to be specified. It scales well to large number of samples and has been used across a large range of application areas in many different fields.
 
 The k-means algorithm divides a set of _N_ samples _X_ into _K_ disjoint clusters _C_, each described by the mean \mu_j of the samples in the cluster. The means are commonly called the cluster “centroids”; note that they are not, in general, points from _X_, although they live in the same space. The K-means algorithm aims to choose centroids that minimise the inertia, or within-cluster sum of squared criterion:
