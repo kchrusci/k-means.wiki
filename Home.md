@@ -6,7 +6,7 @@ At this point algorithm is executed and output data are presented in _**output.t
 
 ![](https://github.com/kchrusci/k-means/blob/master/docs/wiki/output-screen.jpg)
 
-Logger info is used in purpose of logging information, so stdout is redirected on stdin of **info.log** file
+Logger info is used in purpose of logging information, so stdout is redirected on stdin of _**info.log**_ file
 
 ## Description from scikit-learn
 The K-means algorithm clusters data by trying to separate samples in n groups of equal variance, minimizing a criterion known as the inertia or within-cluster sum-of-squares. This algorithm requires the number of clusters to be specified. It scales well to large number of samples and has been used across a large range of application areas in many different fields.
